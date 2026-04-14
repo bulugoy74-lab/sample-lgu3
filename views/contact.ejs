@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title><%= title %></title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <h1>Contact the LGU</h1>
+    <p><strong>Hotline:</strong> (02) 888-1234</p>
+    <p><strong>Email:</strong> support@lgu.gov.ph</p>
+    
+    <form action="/submit-contact" method="POST">
+        <input type="text" placeholder="Your Name" required><br>
+        <textarea placeholder="Your Message"></textarea><br>
+        <button type="submit">Send Message</button>
+    </form>
+    <a href="/">Back to Home</a>
+</body>
+</html>
